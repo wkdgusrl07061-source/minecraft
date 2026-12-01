@@ -1,0 +1,6 @@
+{
+  "name": "마인크래프트 모험 백서 (Minecraft Adventure Codex)",
+  "description": "모험을 사랑하는 게이머들을 위한 마인크래프트 탐험 가이드. 3대 차원(오버월드, 네더, 엔드), 고대 도시 및 시련의 회랑 유적, 바이옴별 모험 요소와 전설적 유물 도감을 제공합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

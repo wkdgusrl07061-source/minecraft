@@ -1,0 +1,114 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body {
+    font-family: 'Galmuri11', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .pixelated {
+    image-rendering: pixelated;
+  }
+  
+  .font-minecraft {
+    font-family: 'Galmuri11', 'Silkscreen', monospace;
+    letter-spacing: -0.02em;
+  }
+
+  /* Minecraft voxel grid pattern */
+  .minecraft-pixel-grid {
+    background-image: 
+      linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  .minecraft-pixel-grid-light {
+    background-image: 
+      linear-gradient(to right, rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  /* Authentic Minecraft 3D Beveled Buttons */
+  .mc-btn {
+    box-shadow: inset -2px -2px 0px 0px rgba(0, 0, 0, 0.5), inset 2px 2px 0px 0px rgba(255, 255, 255, 0.4);
+    image-rendering: pixelated;
+  }
+  .mc-btn:active {
+    box-shadow: inset 2px 2px 0px 0px rgba(0, 0, 0, 0.6), inset -2px -2px 0px 0px rgba(255, 255, 255, 0.2);
+    transform: translateY(1px);
+  }
+
+  /* Minecraft Inventory Inset Slot */
+  .mc-slot {
+    box-shadow: inset 2px 2px 0px 0px rgba(0, 0, 0, 0.6), inset -2px -2px 0px 0px rgba(255, 255, 255, 0.25);
+  }
+
+  /* Minecraft Tooltip Box */
+  .mc-tooltip {
+    background: rgba(16, 0, 16, 0.95);
+    border: 2px solid #280070;
+    box-shadow: 0 0 0 2px #100040, 0 8px 16px rgba(0,0,0,0.5);
+  }
+
+  /* Minecraft Advancement Frame */
+  .mc-advancement {
+    border: 2px solid #5a5a5a;
+    box-shadow: inset 2px 2px 0px 0px rgba(255, 255, 255, 0.3), inset -2px -2px 0px 0px rgba(0, 0, 0, 0.4);
+  }
+
+  /* Minecraft GUI Window / Inventory Chest Container */
+  .mc-gui-window {
+    border: 3px solid #373737;
+    box-shadow: inset 3px 3px 0px 0px #c6c6c6, inset -3px -3px 0px 0px #555555, 0 8px 24px rgba(0, 0, 0, 0.35);
+  }
+
+  /* Minecraft Experience Bar */
+  .mc-xp-container {
+    background-color: #0b1509;
+    border: 2px solid #233519;
+    box-shadow: inset 1px 1px 0px 0px rgba(0, 0, 0, 0.8), inset -1px -1px 0px 0px rgba(255, 255, 255, 0.1);
+  }
+  .mc-xp-fill {
+    background: linear-gradient(180deg, #b2ff59 0%, #76ff03 40%, #55d400 100%);
+    box-shadow: 0 0 6px #76ff03;
+  }
+}
+
+/* Ambient floating spore / pollen particles */
+@keyframes floatUp {
+  0% {
+    transform: translateY(100vh) translateX(0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.7;
+  }
+  85% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-20vh) translateX(25px);
+    opacity: 0;
+  }
+}
+
+.animate-spore-1 {
+  animation: floatUp 18s linear infinite;
+}
+.animate-spore-2 {
+  animation: floatUp 24s linear infinite 3s;
+}
+.animate-spore-3 {
+  animation: floatUp 20s linear infinite 7s;
+}
+.animate-spore-4 {
+  animation: floatUp 26s linear infinite 11s;
+}
+
+/* Light blur utility for crisp background visibility */
+.backdrop-soft-blur {
+  backdrop-filter: blur(2.5px);
+  -webkit-backdrop-filter: blur(2.5px);
+}
